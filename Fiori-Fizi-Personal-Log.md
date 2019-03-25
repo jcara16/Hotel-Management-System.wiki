@@ -1,1 +1,2 @@
-# **Week 1**
+# week 1
+During the first week I did a research in what the software project consists on. Then I found a project idea to discuss with the group and made a short analysis on how we could do it. After the first meeting we chose a hotel management software so I had to do my own research related to this topic. I signed up on git hub and learned the main commands. 
