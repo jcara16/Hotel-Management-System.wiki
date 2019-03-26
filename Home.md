@@ -1,3 +1,4 @@
+### Jona Cara
 # **Week 1**
 
     -We decided upon the idea of making a Hotel Management System Software;
