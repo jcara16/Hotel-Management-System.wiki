@@ -1,3 +1,8 @@
+
+# **Week 2**
+* I started my research about the topic that we chose. 
+* I learned how to use github. 
+
 # **Week 1**
 * In the first week I met with my group members. We selected our team leader, and opened a group chat in WhatsApp where we can talk with each other.
 * In the first meeting that we had I presented my idea about the project which was "My restaurant".
