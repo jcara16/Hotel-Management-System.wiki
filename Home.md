@@ -24,7 +24,7 @@
  
 #
 ## **Week 1**
- - We brainstormed about different ideas related to software engineering, aiming to solve an existing problem in Albanian Market 
+ - We brainstormed about different ideas related to software engineering, aiming to solve an existing problem in Albanian Market, i gave the idea of Hotel Management System which will be adapted to the management structure of an existing hotel;
 
  - After discussing the ideas with the professor we all agreed upon the idea of making a **Hotel Management System** Software which aims to facilitate the management of a hotel in Tirana county;
 
