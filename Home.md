@@ -28,9 +28,9 @@
 
  - After discussing the ideas with the professor we all agreed upon the idea of making a **Hotel Management System** Software which aims to facilitate the management of a hotel in Tirana county;
 
- - We exchanged contact information and decided that WhatsApp and email will be the mean of communication;
-
  - I was elected as team captain
+
+ - We exchanged contact information and decided that WhatsApp and email will be the mean of communication;
 
  - I directed the meeting;
 
