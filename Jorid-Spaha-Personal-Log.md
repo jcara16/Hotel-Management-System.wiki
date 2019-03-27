@@ -1,3 +1,7 @@
+# **Week 3**
+In week 3 I made more research in our project about hotel management system:
+* I am working on non types of nonfunctional requirements. 
+* I am doing a detailed research on externial requirements. 
 
 # **Week 2**
 * I started my research about the topic that we chose. 
