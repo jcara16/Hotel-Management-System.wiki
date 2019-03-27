@@ -16,11 +16,11 @@
 ## **Week 2**
  - Every team member made a detailed research of the chosen topic during this week;
 
- - I set up the repository in **GitHub** and i invited other group members as collaborators;
+ - I set up the repository in **GitHub** and I invited other group members as collaborators;
 
  - I shared a YouTube video tutorial related to **Git** and **GitHub** with the team members in order for everyone to learn basic functionalities of git;  
 
- - I shared a google drive folder so we can exchange our materials and ideas and also as a group we set up Trello which is a website that helps to better organise the project work flow.
+ - I shared a google drive folder so we can exchange our materials and ideas and also as a group we set up **Trello** which is a website that helps to better organise the project work flow.
  
 #
 ## **Week 1**
