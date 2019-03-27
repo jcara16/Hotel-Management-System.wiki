@@ -1,6 +1,7 @@
-Week 2
-
-
+# **Week 2**
+* In this week, I did some research on the non-functional requirements mainly in the organisational requirements about the hotel management system. 
+* Together with the group we decided to visit the owner of the hotel that gave us the main point where we should focus. 
+* Based on the ideas that the owner gave, I conducted that information into the research I was doing and currently I am working on environmental requirements. 
 
 
 
