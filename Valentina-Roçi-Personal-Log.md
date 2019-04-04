@@ -1,10 +1,10 @@
 # **Week 4**
-For this week we had to do the Requirement Specification Document. 
+For this week we had to do the _Requirement Specification Document_. 
 After we divided the work for each one of us, I got to do non-functional requirements, mainly on organisational requirements, which the focus was on:
-*Availability
-*Latency
-*Monitoring
-*Operations
+* Availability
+* Latency
+* Monitoring
+* Operations
 
 # **Week 3**
 * In this week, I did some research on the non-functional requirements mainly in the organisational requirements about the hotel management system. 
