@@ -3,7 +3,7 @@ During this week we worked on the requirements report and decided to divide all 
 1. Project Overview (a summary of our idea, how it will work in general and a entrance to other important parts)
 2. Purpose and scope of the Specification( the reason why we decided to make this project and the scope)
 3.Product Context ( clarifications on what our project consist on)
-and also gave a help on,
+And also gave a help on:
 4.Standards Compliance (how our software will be designed based on the standards)
 5.Data Management (the way how data efficiency is being used)
 6. Network and Hardware Interfaces (where this application will be installed and from where you can have access.)
