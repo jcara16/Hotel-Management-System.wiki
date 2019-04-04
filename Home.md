@@ -6,10 +6,12 @@ Work was divided between team members:
 - Shejla: Project Overview, Purpose and scope of the Specification, Product Context, Standards Compliance, Data Management
 - Fiori: Assumptions, Constraints, Dependencies and a part of functional requirement. 
 - Halisa: Product requirement, User interface Requirements, Usability Requirements, Accessibility, System Interface/Integration, Network and Hardware Interfaces
-- Valentina: Organizational Requirements, Availability, Latency, Monitoring, Operations
+- Valentina: Organisational Requirements, Availability, Latency, Monitoring, Operations
 - Jorid: Security part of external requirement
-The other part of Requirement Specification is completed by me:
-User Scenarios, Functional requirements, Domain requirements,Security protection, Authorisation and Authentication, Portability, Maintenance,Performance, Capacity 
+
+I made the editing and also completed the other part of Requirement Specification is completed by me:
+- User Scenarios, Functional requirements, Domain requirements,Security protection, Authorisation and Authentication, Portability, Maintenance,Performance, Capacity
+- Sketches
 
 
 ## **Week 3**
