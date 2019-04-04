@@ -12,7 +12,7 @@ Work was divided between team members:
 I made the editing and also completed the other part of **Requirement Specification** :
 - I worked on User Scenarios, Functional requirements where in total together with Fiori we made 30 Functional requirements as for now. I also worked on Domain requirements,Security protection, Authorisation and Authentication, Portability, Maintenance,Performance, Capacity, User Characteristics
 - I made the Sketches while also taking ideas from group members. 
-- I also worked on Symfony. 
+- I also worked on Symfony and libraries such as Doctrine ORM. Twing Template. 
 - The technologies that will be used to build this project as regarding the back-end
 and front-end are as below:
     * **BACK-END:** Symfony Framework; Doctrine ORM
