@@ -9,9 +9,14 @@ Work was divided between team members:
 - Valentina: Organisational Requirements, Availability, Latency, Monitoring, Operations
 - Jorid: Security part of external requirement
 
-I made the editing and also completed the other part of Requirement Specification is completed by me:
-- User Scenarios, Functional requirements, Domain requirements,Security protection, Authorisation and Authentication, Portability, Maintenance,Performance, Capacity
-- Sketches
+I made the editing and also completed the other part of **Requirement Specification** :
+- I worked on User Scenarios, Functional requirements where in total together with Fiori we made 30 Functional requirements as for now. I also worked on Domain requirements,Security protection, Authorisation and Authentication, Portability, Maintenance,Performance, Capacity, User Characteristics
+- I also made the Sketches while also taking ideas from group members. 
+- I also worked on Symfony. 
+- The technologies that will be used to build this project as regarding the back-end
+and front-end are as below:
+    * **BACK-END:** Symfony Framework; Doctrine ORM
+    * **FRONT-END:** HTML; CSS; BOOTSTRAP; JAVASCRIPT; JQUERY; TWIG TEMPLATE; REACTJS
 
 
 ## **Week 3**
