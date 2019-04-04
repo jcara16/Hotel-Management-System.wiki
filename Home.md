@@ -1,7 +1,7 @@
 # **Jona Cara**
 
 ## **Week 4**
-During this week we finished Requirement **Specification Document**
+During this week we finished **Requirement Specification Document**.
 Work was divided between team members:
 - Shejla: Project Overview, Purpose and scope of the Specification, Product Context, Standards Compliance, Data Management, Network and Hardware Interfaces
 - Fiori: Assumptions, Constraints, Dependencies and a part of functional requirement. 
@@ -9,7 +9,7 @@ Work was divided between team members:
 - Valentina: Organisational Requirements, Availability, Latency, Monitoring, Operations
 - Jorid: Security part of external requirement
 
-I made the editing and also completed the other part of **Requirement Specification** :
+-> I made the editing and also completed the other part of **Requirement Specification** :
 - I worked on User Scenarios, Functional Requirements. 
 - I also worked on Domain requirements,Security protection, Authorisation and Authentication, Portability, Maintenance, Performance, Capacity, User Characteristics
 - I made the Sketches while also taking ideas from group members. 
