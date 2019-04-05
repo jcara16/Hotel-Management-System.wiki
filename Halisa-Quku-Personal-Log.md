@@ -1,3 +1,12 @@
+# **Week 4**
+In this week I  worked on Non-functional Requirements, mainly in Product Requirements which were focused on the qualities that our product will posses to  guarantee a better usability and performance of the software.
+ My work was conducted in these main points: 
+- User Interface (based on the facilities that the interface will provide to each user of any level)
+- Accessibility
+And
+- Usability ( which describe the opportunities that our product will have to have an enjoyed customer from experience on using this software)
+- Performance (the efficiency of every action and task which has to be completed)
+- Security ( insurance to have a protected navigation with user data on our product) 
 # **Week 3**
 * This week i researched about the non-functional requirements, mainly in Product requirements where I’m working in this part of the project.
 * Together with the group we met our customer (the owner of the hotel ) , which will be able to use our project as soon as we finish 
