@@ -7,6 +7,7 @@ And
 - Usability ( which describe the opportunities that our product will have to have an enjoyed customer from experience on using this software)
 - Performance (the efficiency of every action and task which has to be completed)
 - Security ( insurance to have a protected navigation with user data on our product) 
+I also gave help on the topics which need more the attention of the whole group
 # **Week 3**
 * This week i researched about the non-functional requirements, mainly in Product requirements where I’m working in this part of the project.
 * Together with the group we met our customer (the owner of the hotel ) , which will be able to use our project as soon as we finish 
