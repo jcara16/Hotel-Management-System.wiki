@@ -1,10 +1,16 @@
+ **Week 4**
+Because we met dhe customer directly during the third week everything became more clear on how our project would go on. In order to get a good product we had of course to assume for some details, to have a strong knowledge on what would be the dependencies of our software and the constraints of our project and I worked on that part of our documentation.
+I also worked on some of the main functional requirement of our product, by listing some of them with a short description. I gave each of the functional requirement it’s priority which may change during the project. 
+I have been active in our whatsapp group in order to give my opinion when all members sent something for discussion and when it was needed gave a help on them. 
+
  **Week 3**
 
-During this week I did a more detailed research about hotel management systems. After meeting our customer together with the team member I did:
+During this week I did a more detailed research about hotel management systems. After meeting our customer together with the team member I gave special attention to:
  * the main assumptions of our project
  * constraints 
  * dependencies of our software
- * I am still working on what limitations our project will have and what can we do to minimise them   
+ * I am still working on what limitations our project will have and what can we do to minimise them 
+  
 
 
 **Week 2**                                                            
