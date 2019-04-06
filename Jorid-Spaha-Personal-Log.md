@@ -1,7 +1,12 @@
+# **Week 4**
+During this week We worked on Non-Functional Requirements. I worked on External Requirements:
+1. Security
+2. Protection
+3. Authorization and Authentication
 # **Week 3**
 In week 3 I made more research in our project about hotel management system:
 * I am working on non types of nonfunctional requirements. 
-* I am doing a detailed research on externial requirements. 
+* I am doing a detailed research on external requirements. 
 
 # **Week 2**
 * I started my research about the topic that we chose. 
