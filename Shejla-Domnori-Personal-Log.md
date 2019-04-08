@@ -1,3 +1,9 @@
+# ** Week 5** 
+My work of this week consisted on making the Meeting Report 6, where we clarified the things we added as the user scenarios and the accomplishment of the required Lab work. 
+As for the Lab, as all the members of the group I gave my contribution.
+ I tried to better understand the usage of the UML diagrams, mostly focused on the structure diagram. Three different types of diagrams that I learned were class diagrams, sequence diagrams and state diagrams. 
+Another thing that I gave attention to, were the orientation questions for the midterm exam which is coming. 
+
 # **Week 4**
 During this week we worked on the requirements report and decided to divide all the work for each member. I worked on the:
 * Project Overview (a summary of our idea, how it will work in general and a entrance to other important parts
