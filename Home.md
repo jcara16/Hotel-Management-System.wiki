@@ -1,4 +1,10 @@
 # **Jona Cara**
+## **Week 5**
+During this week we focused in use cases and extension of user scenarios
+- Each team member learned UML diagrams and Use cases
+- We discussed about SElab and completed the assignment which consists of UML diagrams and Use Cases 
+- After discussing with team members i completed the extended user scenarios in the Requirement Specification showing step by step possible functionalities of the system
+- I worked with State Diagrams
 
 ## **Week 4**
 During this week we finished **Requirement Specification Document**.
