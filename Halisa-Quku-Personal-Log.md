@@ -1,3 +1,7 @@
+# **Week 5**
+- I studied the use cases ,UML diagrams 
+- I discussed with the group members for the possible solutions of SELAB 
+- Understood how to explain the functionalities and how to implement them in the project diagrams.
 # **Week 4**
 In this week I  worked on Non-functional Requirements, mainly in Product Requirements which were focused on the qualities that our product will posses to  guarantee a better usability and performance of the software.
  My work was conducted in these main points: 
