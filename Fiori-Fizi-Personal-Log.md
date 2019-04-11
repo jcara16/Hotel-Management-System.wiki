@@ -1,3 +1,9 @@
+ **Week 5**
+
+* I studied UML, use cases and state diagrams.
+* Worked together with the group to solve SE lab. 
+* Have a clear idea how I will use them in our project, and will work on details after midterms.
+
  **Week 4**
 
 Because we met dhe customer directly during the third week everything became more clear on how our project would go on. In order to get a good product we had of course to assume for some details, to have a strong knowledge on what would be the dependencies of our software and the constraints of our project and I worked on that part of our documentation.
