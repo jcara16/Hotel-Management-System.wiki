@@ -1,3 +1,7 @@
+# **Week 5**
+* I started studying Use cases,UML and state diagrams.
+* We worked together on the SElab.
+* I am studying for the midterm exam.
 # **Week 4**
 During this week We worked on Non-Functional Requirements. I worked on External Requirements:
 1. Security
