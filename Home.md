@@ -1,4 +1,6 @@
 # **Jona Cara**
+## **Week 6 - Midterm Exams Week**
+
 ## **Week 5**
 During this week we focused in use cases and extension of user scenarios
 - Each team member learned UML diagrams and Use cases
