@@ -1,3 +1,6 @@
+# **Week 7** 
+# **Week 6**
+MIDTERM EXAMS  
 # **Week 5** 
 * My work of this week consisted on making the Meeting Report 6, where we clarified the things we added as the user scenarios and the accomplishment of the required Lab work. 
 * As for the Lab, as all the members of the group I gave my contribution.
