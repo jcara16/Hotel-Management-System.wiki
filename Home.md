@@ -1,11 +1,27 @@
 # **Jona Cara**
+## **Week 8**
+- Build the database for our website 
+- Created the dashboard panel for Admin user using bootstrap and twig template from symfony.
+- Worked on some basic interactions between the site and the database. I will work with the rest after completing React 
+tutorials 
+
+## **Week 7** 
+- We discussed about previous Use Cases made and how to improve them; At the same time we are working on Use case diagrams
+- All team members are working on:
+    * Activities diagrams, Collaboration diagrams, Class diagrams,
+Component diagrams, DBD schema diagram, DFD, Deployment
+diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
+- We worked on building the homepage of the Hotel which contains information about the hotel, checks room availability and 
+  also contains login & register tab options.
+- I worked with the login page and connected it with the user table from our database which is not completed yet.
+
 ## **Week 6 - Midterm Exams Week**
 
 ## **Week 5**
 During this week we focused in use cases and extension of user scenarios
 - Each team member learned UML diagrams and Use cases
 - We discussed about SElab and completed the assignment which consists of UML diagrams and Use Cases 
-- After discussing with team members i completed the extended user scenarios in the Requirement Specification showing step by step possible functionalities of the system
+- I completed the extended user scenarios in the Requirement Specification showing step by step possible functionalities of the system
 - I worked with State Diagrams
 
 ## **Week 4**
