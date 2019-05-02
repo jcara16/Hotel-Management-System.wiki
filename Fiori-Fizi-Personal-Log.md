@@ -1,4 +1,14 @@
- **Week 5**
+ **Week 7**
+* I have been active with sharing my idea and studying how we can improve previous Use Cases, actually I am working on Use Cases tables 
+* I am working on tables which contains name, summary, actor, description, precondition, alternatives and postcondition, then I have to send the edited document to the group, make a detailed analysis together until we get the final version of them (procedure we are following for all schemas worked by each of us)
+* For each dilemma related to the use cases I am discussing with the team (as each of us has the main focus on the right version of use case during this week), and being active to give my opinion for any question discussed in our group
+
+
+**Week 6**
+Midterms week
+
+
+**Week 5**
 
 * I studied UML, use cases and state diagrams.
 * Worked together with the group to solve SE lab. 
