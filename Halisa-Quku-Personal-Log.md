@@ -1,4 +1,6 @@
 # **Week 7**
+-This week I discussed with my team members about the key points and the problematics which can occur during our work with  diagrams.
+-I worked with Use cases diagrams where i was mainly focused in scenarios and use cases tables to conduct correct components of each use case diagram.
 
 # **Week 6**
 Midterms Week
