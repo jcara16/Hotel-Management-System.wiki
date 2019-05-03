@@ -1,8 +1,8 @@
 **Week 8**
-* I am working on:
+* I am studying on all types of schemas in order to share effective ideas with the group:
 Activities diagrams, Collaboration diagrams, Class diagrams, Component diagrams, DBD schema diagram, DFD, Deployment diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
 * Even we made a separation of schemas we have to work in, each of us is helping the other to get the right version; in this way I am giving suggestions for changes possible, and asking for suggestions on what I am doing. 
-* I am studying for all types of schemas in order my ideas to be as effective as possible. 
+
 
 
 
