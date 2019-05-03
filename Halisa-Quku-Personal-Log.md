@@ -1,3 +1,7 @@
+# **Week 7**
+
+# **Week 6**
+Midterms Week
 # **Week 5**
 - I studied the use cases ,UML diagrams 
 - I discussed with the group members for the possible solutions of SELAB 
