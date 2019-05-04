@@ -1,3 +1,16 @@
+# **Week 7**
+In this week we have been focused more how the project will proceed. We talked about all the possible things that can go wrong with the diagrams, in order to have a better understanding how to fix them. 
+We have decided that each of us will be working with the diagrams. 
+
+
+# **Week 6**
+**Midterm exam.**
+
+# **Week 5**
+In this week:
+*I learned about use cases, UML.
+*We discussed with the group about the solution of the SE lab.
+
 # **Week 4**
 For this week we had to do the _Requirement Specification Document_. 
 After we divided the work for each one of us, I got to do non-functional requirements, mainly on organisational requirements, which the focus was on:
