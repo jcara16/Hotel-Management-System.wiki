@@ -1,4 +1,9 @@
-# **Week 7** 
+# **Week 8**
+I am currently working on some types of diagrams in order to finish the report on time. It took some time to better understand the function of each diagram and to use it for the right purpose. During this week I will be working again on some types of diagrams. I will make the meeting report number 8 where it will be said everything that we discussed during the meeting. 
+
+# **Week 7**
+This week we discussed mostly about how we are going to proceed from now on. Our focus was to continue with the schemes, diagrams and use cases for our project.Each group member is going to work with diagrams, so do I. I also made report number 7 where it was specified what was discussed during this week meeting. I will be collaborating with the other group members sharing ideas in order to came with a good final product. 
+ 
 # **Week 6**
 MIDTERM EXAMS  
 # **Week 5** 
