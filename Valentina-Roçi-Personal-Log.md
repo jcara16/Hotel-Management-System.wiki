@@ -4,7 +4,7 @@ We have decided that each of us will be working with the diagrams.
 
 
 # **Week 6**
-## _**Midterm Week.**_ 
+**Midterm Week**
 
 # **Week 5**
 In this week:
