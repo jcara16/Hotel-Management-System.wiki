@@ -4,12 +4,12 @@ We have decided that each of us will be working with the diagrams.
 
 
 # **Week 6**
-**Midterm exam.**
+## _**Midterm Week.**_ 
 
 # **Week 5**
 In this week:
-*I learned about use cases, UML.
-*We discussed with the group about the solution of the SE lab.
+* I learned about use cases, UML.
+* We discussed with the group about the solution of the SE lab.
 
 # **Week 4**
 For this week we had to do the _Requirement Specification Document_. 
