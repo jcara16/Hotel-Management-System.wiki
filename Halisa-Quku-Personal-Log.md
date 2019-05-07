@@ -1,5 +1,6 @@
 # **Week 8**
-This week we are working with all types of the diagrams such as-
+- This week we are working with all types of the diagrams such as- Activity diagrams, Collaboration diagrams, Class diagrams, Component diagrams, DBD schema diagram, DFD, Deployment diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
+- We separated the work among us where everyone of us will have different types of diagrams to conduct but during our work every component will be discussed with each other , in order to reach the same logic of our software in all diagrams
 # **Week 7**
 - This week I discussed with my team members about the key points and the problematics which can occur during our work with  diagrams.
 - I worked with Use cases diagrams where i was mainly focused in scenarios and use cases tables to conduct correct components of each use case diagram.
