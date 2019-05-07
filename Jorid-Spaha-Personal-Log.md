@@ -1,3 +1,11 @@
+# **Week 8**
+I am continuing working on the diagrams trying to figure how to get the best of them. Asking constantly  for help an supervision from my group members to achieve perfection on our work. 
+ members
+# **Week 7**
+This week I and the team discussed together how we are going to proceed. We talked about the problems that may occur with our diagrams. I am working on some of the diagrams and I am sending them to others so they can double check them if they are alright or not 
+
+# **Week 6**
+Midterms week.
 # **Week 5**
 * I started studying Use cases,UML and state diagrams.
 * We worked together on the SElab.
