@@ -2,7 +2,7 @@
 
 ## **Week 9**
 - Everyone is working with the diagrams assigned, 
-- I worked on extended User Scenarios, Use Cases, State Diagram, Entity relationship Diagram, ER Diagram (DBD Schema Diagram) as for the second draft of Requirement Specification. Sequence diagram is still on process.
+- I worked on extended User Scenarios, Use Cases, State Diagram, Entity relationship Diagram, ER Diagram (DBD Schema Diagram) as for the second draft of **Requirement Specification**. Sequence diagram is still on process.
 - We are checking on everyone's work in order to make suggestion for further improvements of diagrams and schema. 
 - Made the authentication of the user with its Gmail account in order to enter the system. 
 
