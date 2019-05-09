@@ -1,3 +1,10 @@
+**Week 9**
+* I finished use case tables which I have started to work on before
+* I did the activity diagrams including all scenarios our project has. I organised all scenarios in 9 activity diagrams.
+* I did collaboration diagrams. 
+
+
+
 **Week 8**
 * I am studying on all types of schemas in order to share effective ideas with the group:
 Activities diagrams, Collaboration diagrams, Class diagrams, Component diagrams, DBD schema diagram, DFD, Deployment diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
