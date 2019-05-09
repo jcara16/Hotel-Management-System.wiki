@@ -1,3 +1,7 @@
+# **Week 9**
+- I finished Use cases diagrams based on the actors and their duties In the software. 
+- I finished DFD diagrams - Level 0, Level 1, Level 2 - relating every action with its defined process
+- I’m currently working on Sequence diagrams
 # **Week 8**
 - This week we are working with all types of the diagrams such as- Activity diagrams, Collaboration diagrams, Class diagrams, Component diagrams, DBD schema diagram, DFD, Deployment diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
 - We separated the work among us where everyone of us will have different types of diagrams to conduct but during our work every component will be discussed with each other , in order to reach the same logic of our software in all diagrams
