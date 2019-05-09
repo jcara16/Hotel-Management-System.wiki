@@ -1,6 +1,6 @@
 # **Week 8**
-*About this week we are working with all types of the diagrams such as- Activity diagrams, Collaboration diagrams, Class diagrams, Component diagrams, DBD schema diagram, DFD, Deployment diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
-*We made a division of the work in order to understand well how they function in relation of the project. We will be in touch every time to see that we are going through with the same logic. 
+* About this week we are working with all types of the diagrams such as- Activity diagrams, Collaboration diagrams, Class diagrams, Component diagrams, DBD schema diagram, DFD, Deployment diagram, ERD, Object diagram, Sequence diagram, State diagram, Use Case diagram and tables.
+* We made a division of the work in order to understand well how they function in relation of the project. We will be in touch every time to see that we are going through with the same logic. 
 
 
 # **Week 7**
