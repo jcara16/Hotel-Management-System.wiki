@@ -16,7 +16,7 @@ MIDTERM EXAMS
 * Another thing that I gave attention to, were the orientation questions for the midterm exam which is coming. 
 
 # **Week 4**
-During this week we worked on the requirements report and decided to divide all the work for each member. I worked on the:
+During this week we worked on the requirements report and decided to divide all the work for each member. I worked on :
 * Project Overview (a summary of our idea, how it will work in general and a entrance to other important parts
 * Purpose and scope of the Specification( the reason why we decided to make this project and the scope)
 * Product Context ( clarifications on what our project consist on)
