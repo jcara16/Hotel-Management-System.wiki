@@ -1,9 +1,18 @@
 # **Jona Cara**
 
 ## **Week 9**
-- Everyone is working with the diagrams assigned, 
-- I worked on extended User Scenarios, Use Cases, State Diagram, Entity relationship Diagram, ER Diagram (DBD Schema Diagram) as for the second draft of **Requirement Specification**. Sequence diagram is still on process.
-- We are checking on everyone's work in order to make suggestion for further improvements of diagrams and schema. 
+During this week we finished the second draft of **Requirement Specification Document**.
+
+Work completed by each team member:
+- Fiori: Use Case Tables, Activity & Swimlane Diagrams, Collaboration Diagrams, Deployment Diagram, added two User Scenarios; 
+- Halisa: Use Case Diagrams, DFD diagrams - Level 0, 1 & 2, Sequence Diargam and also gave ideas on how to build Component Diagram;
+- Shejla: Object Diagram;
+- Valentina: Class Diagram;
+- Jorid: Discussed about diagrams overall but did not work on any specific type of diagram;
+
+Work completed by me:
+- I finished: Extended User Scenarios, State Diagram, Entity Relationship Diagram, DBD Schema Diagram, Component Diagram, CRUD Class Diagram, Use Case table of User Login, Use Case Diagram of Basic Operations, Receptionist-Guest. 
+
 - Made Google Authentication for the customers in order to register or login into the system directly using their gmail 
   account.
 - Modified .htaccess and .hosts file to rewrite the url into hotelenera.com and to redirect to our project with the new 
