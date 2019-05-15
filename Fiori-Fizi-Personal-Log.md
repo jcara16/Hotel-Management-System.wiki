@@ -1,7 +1,10 @@
 **Week 9**
 * I finished use case tables which I have started to work on before
-* I did the activity diagrams including all scenarios our project has. I organised all scenarios in 9 activity diagrams.
+* I added user scenarios. 
+* I did the activity diagrams including all scenarios our project has.
 * I did collaboration diagrams. 
+* I did deployment diagram. 
+
 
 
 
