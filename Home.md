@@ -1,5 +1,10 @@
 # **Jona Cara**
 
+##**Week 10**
+After finishing second draft of requirement specification our focus is in working with the code while also editing the whole document. 
+- worked on the code where i added CRUD for staff and rooms, made login checking
+- edited homepage   
+
 ## **Week 9**
 During this week we finished the second draft of **Requirement Specification Document**.
 
