@@ -1,7 +1,7 @@
 # **Week 10**
-1. We finished the diagrams report and presented it to our professor. Some things needed to be changed and fixed so we all will be working on that.
-1.  Made meeting report number 10, where it was clarified what we decided during our meeting.
-1.  I will also be ready to give my contribution, if help is needed during the left part.
+* 1. We finished the diagrams report and presented it to our professor. Some things needed to be changed and fixed so we all will be working on that.
+* 1.  Made meeting report number 10, where it was clarified what we decided during our meeting.
+* 1.  I will also be ready to give my contribution, if help is needed during the left part.
 
 # **Week 9**
 This week I was mostly focused on working with the Object diagrams which are some particular set of objects and attributes. I tried to make a logical connection of object diagram with Class, so they can follow up the same idea. Also worked on the meeting report number 9, where it was clarified all the work done from each member of the group.
