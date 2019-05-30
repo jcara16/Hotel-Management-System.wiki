@@ -1,3 +1,7 @@
+**Week 10**
+* During this week I’ve edited the schemas I’ve been working with after discussion with professor. 
+* Fixed any scenarios needed. 
+
 **Week 9**
 * I finished use case tables which I have started to work on before
 * I added some user scenarios. 
