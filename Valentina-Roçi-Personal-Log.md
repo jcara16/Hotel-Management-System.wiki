@@ -1,3 +1,7 @@
+# **Week 10**
+* We went through our diagram report to fix what we discussed with our professor. 
+ 
+
 # **Week 9**
 * This week, we all worked on the tasked that we divided. 
 * I had to work on the Class Diagram. 
