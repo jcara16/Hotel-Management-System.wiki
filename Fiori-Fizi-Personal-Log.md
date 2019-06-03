@@ -1,5 +1,5 @@
 **Week 10**
-* During this week I’ve edited the schemas I’ve been working with after discussion with professor. 
+* After discussion with professor, during this week I’ve edited the schemas I’ve been working with. 
 * Fixed any scenarios needed. 
 
 **Week 9**
