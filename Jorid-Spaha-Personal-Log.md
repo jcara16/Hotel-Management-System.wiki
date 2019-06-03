@@ -1,5 +1,11 @@
+# **Week 10**
+During this week we went back to the diagrams, because after talking with professor somethings needed to be changed and fixed.
+I and the others are double checking the project to be sure that everything is all right for the final presentation. 
+# **Week 9**
+During this week we finished the second draft of the Requirement Specification Document.
+All the diagrams are made by the girls, so  I am just helping them.
 # **Week 8**
-I am continuing working on the diagrams trying to figure how to get the best of them. Asking constantly  for help an supervision from my group members to achieve perfection on our work. 
+I am continuing working on the diagrams trying to figure how to get the best of them. Asking constantly for help supervision from my group members to achieve perfection on our work. 
  members
 # **Week 7**
 This week I and the team discussed together how we are going to proceed. We talked about the problems that may occur with our diagrams. I am working on some of the diagrams and I am sending them to others so they can double check them if they are alright or not 
