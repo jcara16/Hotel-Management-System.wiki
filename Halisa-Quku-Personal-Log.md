@@ -1,3 +1,6 @@
+# **Week 10**
+- After the suggestions of the professor for second draft i have edited the diagrams for which i was responsible.
+- I gave my ideas for other needed documentation changes.
 # **Week 9**
 - I finished Use cases diagrams based on the actors and their duties In the software. 
 - I finished DFD diagrams - Level 0, Level 1, Level 2 - relating every action with its defined process
