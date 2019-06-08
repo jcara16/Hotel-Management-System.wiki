@@ -1,5 +1,14 @@
 # **Jona Cara**
 
+## **Week 11**
+
+- As a team we finished **Requirement Specification Document** while editing parts that needed attention and also adding what was required by the professor.
+- Each team member edited the diagrams previously assigned in the second draft.
+- I help in project planning part of the document where i edited task distribution, while Fiori and Halisa worked on Network Diagram and Gantt Chart. After we finished we checked the final work together.
+- I finished Coding part which was build using **Symfony 4.2** Framework with **MVC** architecture,**Doctrine ORM**, **Twig** template from Symfony and Bootstrap template. 
+- I used **DoctrineFixturesBundle** and faker-bundle to populate the database.
+- I used other bundles such as **Oauth2** for Google Authentication, **UserProviderInterface** for login authentication and other features such as **Bcrypt** encoder and **Cross-Site Request Forgery** (CSRF) protection.
+
 ## **Week 10**
 
 After finishing second draft of requirement specification our focus is in working with the code while also editing the whole document. 
