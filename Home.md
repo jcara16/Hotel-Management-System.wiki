@@ -4,7 +4,7 @@
 
 - As a team we finished **Requirement Specification Document** while editing parts that needed attention and also adding what was required by the professor.
 - Each team member edited the diagrams previously assigned in the second draft.
-- I help in project planning part of the document where i edited task distribution, while Fiori and Halisa worked on Network Diagram and Gantt Chart. After we finished we checked the final work together.
+- I helped in "Project Planning" part of the document where i edited task distribution, while Fiori and Halisa worked on Network Diagram and Gantt Chart. After we finished we checked the final work together.
 - I reviewed the overall requirements specification document
 - I finished Coding part which was build using **Symfony 4.2** Framework with **MVC** architecture,**Doctrine ORM**, **Twig** template from Symfony and Bootstrap template. 
 - I used **DoctrineFixturesBundle** and faker-bundle to populate the database.
