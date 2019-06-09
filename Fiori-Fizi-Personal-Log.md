@@ -1,4 +1,4 @@
-**Week 11 **
+**Week 11**
 
 * Me and Halisa worked on network diagram, Grant Chart, task distribution document, abbreviations, definitions and acronyms of our project. 
  * Worked on last editions needed o be fixed in the project (work focused on schemas) .
