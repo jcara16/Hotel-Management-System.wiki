@@ -1,3 +1,7 @@
+# **Week 11**
+- The final week i did some changes on the diagrams i worked with (Use Cases , Sequence Diagrams , DFD ) and also in the State diagrams. 
+- I worked with Fiori on task distribution, Network diagram and Gantt chart. 
+- Also helped in last edition of the document with acronyms , abbreviations and definitions.
 # **Week 10**
 - After the suggestions of the professor for second draft i have edited the diagrams for which i was responsible.
 - I gave my ideas for other needed documentation changes.
