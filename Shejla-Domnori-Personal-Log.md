@@ -1,3 +1,9 @@
+# **Week 11**
+* During this week I made my last editing on the diagrams. 
+* Made meeting report number 11, which was also the last meeting report. 
+* After girls made the last changes on the diagrams, I made a reformation of the requirement and specification draft and than passed it to our group leader. 
+* Also populated the functional requirements with the specific dates for each task and each member.
+ 
 # **Week 10**
 * We finished the diagrams report and presented it to our professor. Some things needed to be changed and fixed so we all will be working on that.
 * Made meeting report number 10, where it was clarified what we decided during our meeting.
