@@ -1,3 +1,8 @@
+# **Week 11**
+* About this week i did the final editing of my work.
+
+
+
 # **Week 10**
 * About this week, we went through our diagram report to fix what we discussed with our professor. 
 * We are finalising our project, so we are looking very carefully if anything needs to be edited.   
