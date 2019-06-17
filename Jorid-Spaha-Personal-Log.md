@@ -1,3 +1,5 @@
+# **Week 11** 
+I did organizational chart of hotel. Double checked everything because it is the last week. 
 # **Week 10**
 During this week we went back to the diagrams, because after talking with professor somethings needed to be changed and fixed.
 I and the others are double checking the project to be sure that everything is all right for the final presentation. 
